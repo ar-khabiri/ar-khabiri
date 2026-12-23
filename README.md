@@ -1,12 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0F172A&height=90&section=header" alt="Header Wave" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2000&pause=1000&color=F8FAFC&background=0F172A&center=true&vCenter=true&multiline=true&repeat=false&width=600&height=115&lines=%3E+Abdelrahman+Mohamed;Full-Stack+Developer+%C2%B7+React+%C2%B7+Node.js" alt="Abdelrahman Mohamed - Full-Stack Developer" />
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2000&pause=500&color=3B82F6&center=true&vCenter=true&multiline=true&repeat=false&width=560&height=80&lines=%3E+Abdelrahman+Mohamed;Full-Stack+Developer+%C2%B7+React+%C2%B7+Node.js" alt="Abdelrahman Mohamed - Full-Stack Developer" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=1200&color=64748B&center=true&vCenter=true&repeat=true&width=480&height=35&lines=Building+full-stack+web+applications;Building+resilient+real-time+systems" alt="Tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2200&pause=3000&color=3B82F6&center=true&vCenter=true&repeat=true&width=560&height=40&lines=Building+full-stack+web+applications;Engineering+real-time+systems;Working+with+TypeScript%2C+Next.js+%26+Node.js;Designing+scalable+REST+APIs+%26+databases;Turning+ideas+into+production-ready+apps" alt="Tagline" />
 
 <br /><br />
 
