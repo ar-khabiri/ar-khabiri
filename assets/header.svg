@@ -1,204 +1,100 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" role="img" aria-label="Abdelrahman Mohamed - Full-Stack Developer">
-  <defs>
-    <radialGradient id="skyGlow" cx="50%" cy="42%" r="62%">
-      <stop offset="0%" stop-color="#28313e" />
-      <stop offset="48%" stop-color="#131820" />
-      <stop offset="100%" stop-color="#06080c" />
-    </radialGradient>
-
-    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#e2e8f0" stop-opacity="0.16" />
-      <stop offset="65%" stop-color="#cbd5e1" stop-opacity="0.04" />
-      <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0" />
-    </linearGradient>
-
-    <linearGradient id="fogGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#94a3b8" stop-opacity="0" />
-      <stop offset="50%" stop-color="#cbd5e1" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0" />
-    </linearGradient>
-
-    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="12" />
-    </filter>
-
-    <filter id="textGlow" x="-15%" y="-30%" width="130%" height="160%">
-      <feGaussianBlur stdDeviation="2.5" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
-
-    <clipPath id="cardClip">
-      <rect width="900" height="220" rx="12" />
-    </clipPath>
-
-    <clipPath id="typeLine1">
-      <rect x="190" y="62" width="0" height="54">
-        <animate attributeName="width" from="0" to="520" dur="1.7s" begin="0.2s" fill="freeze" />
-      </rect>
-    </clipPath>
-
-    <clipPath id="typeLine2">
-      <rect x="210" y="116" width="0" height="36">
-        <animate attributeName="width" from="0" to="480" dur="1.4s" begin="1.7s" fill="freeze" />
-      </rect>
-    </clipPath>
-  </defs>
-
-  <style>
-    .title {
-      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 30px;
-      font-weight: 700;
-      fill: #f8fafc;
-      letter-spacing: 0.5px;
-    }
-    .subtitle {
-      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 16px;
-      font-weight: 500;
-      fill: #94a3b8;
-      letter-spacing: 0.4px;
-    }
-    .cursor {
-      fill: #3b82f6;
-      animation: blink 1s steps(2, start) infinite;
-    }
-    .beam-1 {
-      animation: beamPulse 7s ease-in-out infinite;
-    }
-    .beam-2 {
-      animation: beamPulse 9s ease-in-out infinite 2.5s;
-    }
-    .fog-1 {
-      animation: fogDrift 20s ease-in-out infinite alternate;
-    }
-    .fog-2 {
-      animation: fogDriftReverse 26s ease-in-out infinite alternate;
-    }
-    .tree-left {
-      transform-origin: 70px 220px;
-      animation: swaySlow 8s ease-in-out infinite;
-    }
-    .tree-right {
-      transform-origin: 830px 220px;
-      animation: swaySlow 9.5s ease-in-out infinite 1.2s;
-    }
-    .branch-top {
-      transform-origin: 0px 20px;
-      animation: swayBranch 6.5s ease-in-out infinite;
-    }
-    .grass-1 {
-      transform-origin: 180px 220px;
-      animation: swayGrass 4.5s ease-in-out infinite;
-    }
-    .grass-2 {
-      transform-origin: 710px 220px;
-      animation: swayGrass 5.2s ease-in-out infinite 0.8s;
-    }
-    .mote-1 { animation: floatMote 11s ease-in-out infinite; }
-    .mote-2 { animation: floatMote 14s ease-in-out infinite 3s; }
-    .mote-3 { animation: floatMote 9.5s ease-in-out infinite 1.5s; }
-    .mote-4 { animation: floatMote 12.5s ease-in-out infinite 4.5s; }
-
-    @keyframes blink {
-      0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0; }
-    }
-    @keyframes beamPulse {
-      0%, 100% { opacity: 0.45; transform: translateX(0px); }
-      50% { opacity: 0.9; transform: translateX(14px); }
-    }
-    @keyframes fogDrift {
-      0% { transform: translateX(-45px); }
-      100% { transform: translateX(55px); }
-    }
-    @keyframes fogDriftReverse {
-      0% { transform: translateX(45px); }
-      100% { transform: translateX(-50px); }
-    }
-    @keyframes swaySlow {
-      0%, 100% { transform: rotate(0deg); }
-      50% { transform: rotate(1.6deg); }
-    }
-    @keyframes swayBranch {
-      0%, 100% { transform: rotate(0deg); }
-      50% { transform: rotate(2.4deg); }
-    }
-    @keyframes swayGrass {
-      0%, 100% { transform: skewX(0deg); }
-      50% { transform: skewX(7deg); }
-    }
-    @keyframes floatMote {
-      0% { transform: translate(0px, 16px); opacity: 0; }
-      25% { opacity: 0.55; }
-      75% { opacity: 0.35; }
-      100% { transform: translate(18px, -45px); opacity: 0; }
-    }
-  </style>
-
-  <g clip-path="url(#cardClip)">
-    <rect width="900" height="220" fill="url(#skyGlow)" />
-
-    <polygon class="beam-1" points="260,0 385,0 470,220 295,220" fill="url(#beamGrad)" />
-    <polygon class="beam-2" points="510,0 620,0 710,220 555,220" fill="url(#beamGrad)" />
-
-    <g fill="#0b0e14" opacity="0.72">
-      <path d="M135,220 L142,40 L149,220 Z" />
-      <path d="M210,220 L215,75 L220,220 Z" />
-      <path d="M685,220 L691,55 L697,220 Z" />
-      <path d="M760,220 L765,85 L771,220 Z" />
-    </g>
-
-    <ellipse class="fog-1" cx="380" cy="175" rx="340" ry="42" fill="url(#fogGrad)" filter="url(#softBlur)" />
-    <ellipse class="fog-2" cx="560" cy="195" rx="380" ry="38" fill="url(#fogGrad)" filter="url(#softBlur)" />
-
-    <g fill="#e2e8f0">
-      <circle class="mote-1" cx="240" cy="150" r="1.4" />
-      <circle class="mote-2" cx="410" cy="175" r="1.8" />
-      <circle class="mote-3" cx="595" cy="145" r="1.3" />
-      <circle class="mote-4" cx="730" cy="168" r="1.6" />
-    </g>
-
-    <g class="tree-left" fill="#05070a">
-      <path d="M42,220 C52,155 56,80 50,0 L76,0 C74,75 82,150 96,220 Z" />
-      <path d="M68,92 C98,84 128,74 152,58 C124,80 96,94 68,105 Z" />
-      <path d="M56,128 C34,116 14,108 0,104 L0,115 C18,120 38,128 58,140 Z" />
-    </g>
-
-    <g class="branch-top" fill="#05070a">
-      <path d="M0,14 C55,22 108,34 158,18 C110,42 58,34 0,28 Z" />
-      <path d="M88,28 C108,42 124,52 142,56 C120,56 102,46 80,32 Z" />
-    </g>
-
-    <g class="tree-right" fill="#05070a">
-      <path d="M806,220 C820,145 826,75 824,0 L852,0 C848,80 854,155 864,220 Z" />
-      <path d="M824,84 C790,74 762,62 736,44 C766,68 794,84 824,96 Z" />
-      <path d="M830,136 C806,130 786,124 768,116 C788,130 808,138 830,148 Z" />
-    </g>
-
-    <g class="grass-1" fill="#05070a">
-      <path d="M150,220 Q154,196 146,184 Q159,198 160,220 Z" />
-      <path d="M168,220 Q176,192 184,180 Q180,198 178,220 Z" />
-      <path d="M190,220 Q198,200 208,192 Q200,206 198,220 Z" />
-    </g>
-
-    <g class="grass-2" fill="#05070a">
-      <path d="M692,220 Q686,198 678,188 Q694,200 700,220 Z" />
-      <path d="M712,220 Q720,194 728,184 Q722,202 722,220 Z" />
-      <path d="M734,220 Q742,202 752,195 Q744,208 742,220 Z" />
-    </g>
-
-    <path d="M0,206 Q160,194 340,205 T700,202 T900,208 L900,220 L0,220 Z" fill="#040508" />
-
-    <g clip-path="url(#typeLine1)" filter="url(#textGlow)">
-      <text x="450" y="102" text-anchor="middle" class="title">&gt; Abdelrahman Mohamed<tspan class="cursor">_</tspan></text>
-    </g>
-
-    <g clip-path="url(#typeLine2)">
-      <text x="450" y="138" text-anchor="middle" class="subtitle">Full-Stack Developer · React · Node.js</text>
-    </g>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" role="img" aria-label="Abdelrahman Mohamed - Software Engineer" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#090e1f"/><stop offset=".65" stop-color="#17234a"/><stop offset="1" stop-color="#3a3f6b"/></linearGradient>
+<clipPath id="card"><rect width="900" height="220" rx="12"/></clipPath>
+<clipPath id="l1"><rect x="230" y="62" width="0" height="50"><animate attributeName="width" to="440" dur="1.7s" begin="0.2s" fill="freeze"/></rect></clipPath>
+</defs>
+<style>
+text{font-family:'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.title{font-size:30px;font-weight:700;fill:#f8fafc}
+.sub{font-size:16px;fill:#b6c2e0;letter-spacing:2px;opacity:0;animation:show 1s 1.9s forwards}
+.cur{fill:#fbbf77;animation:blink 1s steps(2,start) infinite}
+.star{animation:tw 4s ease-in-out infinite}
+.link{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.2s ease-out forwards}
+@keyframes show{to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@keyframes tw{50%{opacity:.3}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.cur,.star{animation:none}.sub{animation:none;opacity:1}.link{animation:none;stroke-dashoffset:0}}
+</style>
+<g clip-path="url(#card)">
+<rect width="900" height="220" fill="url(#sky)"/>
+<circle class="star" style="animation-delay:1.3s" cx="162" cy="109" r="1.1" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:0.2s" cx="848" cy="145" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:1.5s" cx="67" cy="137" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:0.1s" cx="452" cy="115" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:1.0s" cx="572" cy="116" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:3.3s" cx="134" cy="65" r="1.1" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:2.5s" cx="71" cy="155" r="1.1" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:1.6s" cx="234" cy="19" r="1.1" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:3.4s" cx="304" cy="115" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:2.2s" cx="592" cy="86" r="1.1" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:3.3s" cx="193" cy="34" r="1.1" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:2.3s" cx="200" cy="103" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:2.2s" cx="72" cy="152" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:2.5s" cx="516" cy="144" r="0.8" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:3.1s" cx="484" cy="157" r="0.8" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:1.4s" cx="262" cy="54" r="1.1" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:3.1s" cx="91" cy="155" r="0.8" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:2.1s" cx="359" cy="122" r="0.8" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:2.4s" cx="82" cy="38" r="1.1" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:1.7s" cx="783" cy="95" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:3.7s" cx="439" cy="18" r="1.1" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:0.3s" cx="579" cy="154" r="0.8" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:1.4s" cx="366" cy="160" r="0.8" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:2.3s" cx="475" cy="25" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:3.8s" cx="493" cy="24" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:2.9s" cx="325" cy="155" r="1.1" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:3.3s" cx="299" cy="106" r="1.1" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:1.4s" cx="480" cy="98" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:2.4s" cx="513" cy="23" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:3.1s" cx="140" cy="71" r="0.8" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:1.6s" cx="516" cy="28" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:1.8s" cx="570" cy="79" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:3.3s" cx="892" cy="148" r="0.8" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:2.8s" cx="375" cy="105" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:0.6s" cx="188" cy="46" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:2.6s" cx="20" cy="132" r="1.1" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:0.7s" cx="296" cy="9" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:1.7s" cx="386" cy="152" r="0.8" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:3.8s" cx="715" cy="139" r="1.1" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:2.6s" cx="765" cy="21" r="0.8" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:3.6s" cx="806" cy="151" r="0.8" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:1.6s" cx="411" cy="34" r="0.8" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:2.5s" cx="71" cy="56" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:3.9s" cx="459" cy="49" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:1.4s" cx="61" cy="34" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:2.3s" cx="557" cy="33" r="0.8" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:2.5s" cx="80" cy="61" r="1.1" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:1.5s" cx="657" cy="72" r="0.8" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:2.4s" cx="493" cy="39" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:3.4s" cx="485" cy="130" r="0.8" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:1.2s" cx="155" cy="34" r="1.1" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:1.4s" cx="279" cy="130" r="1.1" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:0.6s" cx="31" cy="60" r="1.1" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:1.4s" cx="714" cy="147" r="0.6" fill="#dbe4ff"/>
+<circle class="star" style="animation-delay:3.0s" cx="313" cy="31" r="1.1" fill="#dbe4ff"/>
+<path class="link" style="animation-delay:0.4s" pathLength="1" d="M35 120L75 72" stroke="#8ea2e8" stroke-opacity=".6" fill="none"/>
+<path class="link" style="animation-delay:1.0s" pathLength="1" d="M75 72L130 90" stroke="#8ea2e8" stroke-opacity=".6" fill="none"/>
+<path class="link" style="animation-delay:1.6s" pathLength="1" d="M130 90L165 45" stroke="#8ea2e8" stroke-opacity=".6" fill="none"/>
+<path class="link" style="animation-delay:2.2s" pathLength="1" d="M165 45L215 62" stroke="#8ea2e8" stroke-opacity=".6" fill="none"/>
+<circle cx="35" cy="120" r="7" fill="#a5b4fc" opacity=".14"/><circle cx="35" cy="120" r="2.6" fill="#eef2ff"/>
+<circle cx="75" cy="72" r="7" fill="#a5b4fc" opacity=".14"/><circle cx="75" cy="72" r="2.6" fill="#eef2ff"/>
+<circle cx="130" cy="90" r="7" fill="#a5b4fc" opacity=".14"/><circle cx="130" cy="90" r="2.6" fill="#eef2ff"/>
+<circle cx="165" cy="45" r="7" fill="#a5b4fc" opacity=".14"/><circle cx="165" cy="45" r="2.6" fill="#eef2ff"/>
+<circle cx="215" cy="62" r="7" fill="#a5b4fc" opacity=".14"/><circle cx="215" cy="62" r="2.6" fill="#eef2ff"/>
+<path class="link" style="animation-delay:0.7s" pathLength="1" d="M690 52L738 85" stroke="#8ea2e8" stroke-opacity=".6" fill="none"/>
+<path class="link" style="animation-delay:1.3s" pathLength="1" d="M738 85L785 42" stroke="#8ea2e8" stroke-opacity=".6" fill="none"/>
+<path class="link" style="animation-delay:1.9s" pathLength="1" d="M785 42L825 100" stroke="#8ea2e8" stroke-opacity=".6" fill="none"/>
+<path class="link" style="animation-delay:2.5s" pathLength="1" d="M825 100L872 70" stroke="#8ea2e8" stroke-opacity=".6" fill="none"/>
+<circle cx="690" cy="52" r="7" fill="#a5b4fc" opacity=".14"/><circle cx="690" cy="52" r="2.6" fill="#eef2ff"/>
+<circle cx="738" cy="85" r="7" fill="#a5b4fc" opacity=".14"/><circle cx="738" cy="85" r="2.6" fill="#eef2ff"/>
+<circle cx="785" cy="42" r="7" fill="#a5b4fc" opacity=".14"/><circle cx="785" cy="42" r="2.6" fill="#eef2ff"/>
+<circle cx="825" cy="100" r="7" fill="#a5b4fc" opacity=".14"/><circle cx="825" cy="100" r="2.6" fill="#eef2ff"/>
+<circle cx="872" cy="70" r="7" fill="#a5b4fc" opacity=".14"/><circle cx="872" cy="70" r="2.6" fill="#eef2ff"/>
+<path d="M0 180Q130 135 280 175T580 172T900 155V220H0Z" fill="#1b2348"/>
+<path d="M0 200Q180 168 390 198T900 188V220H0Z" fill="#0c1127"/>
+<g clip-path="url(#l1)"><text class="title" x="450" y="98" text-anchor="middle">&gt; Abdelrahman Mohamed<tspan class="cur">_</tspan></text></g>
+<text class="sub" x="450" y="132" text-anchor="middle">Software Engineer</text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyYmNkNTA0NC1lZGFmLTQ2OGQtODJmZi1mYzU2MGVmYjBjODQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKsRQnkwMNBuLux50IdvjcEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphNmJjYWIxYi0xYTI2LTRiMTYtYTNkOC05ODgwY2Y5ZTI0YjRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoavmCtmpSxdORGC6MJ4vQRgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggu7jGgRHSdhdPuYIpL4kTk6y258/axDGY9lUBc737+VukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKTnmXtdps4keaKcQDpQ+r8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIH+NEJoma20C50PHx2mmBqqP2IM8ND9GTVJjOqXO4RKtZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSNkZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjJiY2Q1MDQ0LWVkYWYtNDY4ZC04MmZmLWZjNTYwZWZiMGM4NC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjY2MTczNWNjLTllZGEtNGVkMS04MGVmLWQzOWUwYTEyYmQzM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCC7uMaBEdJ2F0+5gikviROTrLbnz9rEMZj2VQFzvfv5W6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggmWlhqG36IZOHsM/NxwllUqXTOGTz85iKPaAdlVRC+kiiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggT+xk5Rmgd1tMVH4aXuJfPOmy532bgfuOO5SpB0KbwMh0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBDbaOWo3m39PdN5Pf9x0a6zLVrt3ZCkZjSI7ZBNFWlByBuOwhizpnm3eKx0kZFeAHHb7m7za0JbY3tooC5+o8U=</c2pa:manifest></metadata></svg>
