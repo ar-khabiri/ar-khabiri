@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2000&pause=1000&color=F8FAFC&background=0F172A&center=true&vCenter=true&multiline=true&repeat=false&width=600&height=115&lines=%3E+Abdelrahman+Mohamed;Full-Stack+Developer+%C2%B7+React+%C2%B7+Node.js" alt="Abdelrahman Mohamed - Full-Stack Developer" />
+<img width="100%" src="./assets/header.svg" alt="Abdelrahman Mohamed - Full-Stack Developer" />
 
 <br />
 
@@ -8,7 +8,8 @@
 
 <br /><br />
 
-<a href="https://abdelrhman.online" title="Portfolio"><img src="https://api.iconify.design/mdi/web.svg?color=%233B82F6&height=28" alt="Portfolio" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkedin.com/in/abdelrhman-mohammad-683632337" title="LinkedIn"><img src="https://api.iconify.design/mdi/linkedin.svg?color=%230A66C2&height=28" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:dev.abdelrhman.mohammad@gmail.com" title="Email"><img src="https://api.iconify.design/mdi/gmail.svg?color=%23EA4335&height=28" alt="Email" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://x.com/ZYDOM1111111112" title="X"><img src="https://api.iconify.design/simple-icons/x.svg?color=%2371717A&height=24" alt="X" /></a>
+<a href="https://abdelrhman.online" title="Portfolio"><img src="https://api.iconify.design/lucide/folder-code.svg?color=%233B82F6&height=28" alt="Portfolio" /></a>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkedin.com/in/abdelrhman-mohammad-683632337" title="LinkedIn"><img src="https://api.iconify.design/mdi/linkedin.svg?color=%230A66C2&height=28" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:dev.abdelrhman.mohammad@gmail.com" title="Email"><img src="https://api.iconify.design/mdi/gmail.svg?color=%23EA4335&height=28" alt="Email" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://x.com/ZYDOM1111111112" title="X"><img src="https://api.iconify.design/simple-icons/x.svg?color=%2371717A&height=24" alt="X" /></a>
 
 </div>
 
