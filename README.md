@@ -1,15 +1,14 @@
 <div align="center">
 
-<img width="100%" src="./assets/header.svg" alt="Abdelrahman Mohamed - Full-Stack Developer" />
+<img width="100%" src="./assets/header.svg" alt="Abdelrahman Mohamed - Software Engineer" />
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2200&pause=3000&color=3B82F6&center=true&vCenter=true&repeat=true&width=560&height=40&lines=Building+full-stack+web+applications;Engineering+real-time+systems;Working+with+TypeScript%2C+Next.js+%26+Node.js;Designing+scalable+REST+APIs+%26+databases;Turning+ideas+into+production-ready+apps" alt="Tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2200&pause=3000&color=7B8CDE&center=true&vCenter=true&repeat=true&width=560&height=40&lines=Building+full-stack+web+applications;Engineering+real-time+systems;Working+with+TypeScript%2C+Next.js+%26+Node.js;Designing+scalable+REST+APIs+%26+databases;Turning+ideas+into+production-ready+apps" alt="Tagline" />
 
 <br /><br />
 
-<a href="https://abdelrhman.online" title="Portfolio"><img src="https://api.iconify.design/lucide/folder-code.svg?color=%233B82F6&height=28" alt="Portfolio" /></a>
-&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkedin.com/in/abdelrhman-mohammad-683632337" title="LinkedIn"><img src="https://api.iconify.design/mdi/linkedin.svg?color=%230A66C2&height=28" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:dev.abdelrhman.mohammad@gmail.com" title="Email"><img src="https://api.iconify.design/mdi/gmail.svg?color=%23EA4335&height=28" alt="Email" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://x.com/ZYDOM1111111112" title="X"><img src="https://api.iconify.design/simple-icons/x.svg?color=%2371717A&height=24" alt="X" /></a>
+<a href="https://abdelrhman.online" title="Portfolio"><img src="https://api.iconify.design/lucide/folder-code.svg?color=%238EA2E8&height=28" alt="Portfolio" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkedin.com/in/abdelrhman-mohammad-683632337" title="LinkedIn"><img src="https://api.iconify.design/mdi/linkedin.svg?color=%230A66C2&height=28" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:dev.abdelrhman.mohammad@gmail.com" title="Email"><img src="https://api.iconify.design/mdi/gmail.svg?color=%23EA4335&height=28" alt="Email" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://x.com/ZYDOM1111111112" title="X"><img src="https://api.iconify.design/simple-icons/x.svg?color=%238EA2E8&height=24" alt="X" /></a>
 
 </div>
 
@@ -26,7 +25,7 @@
 
 `React 19` `TypeScript` `Express 5` `Socket.io` `MongoDB` `Zustand`
 
-<a href="https://chat.abdelrhman.online/"><img src="https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Najwa Live Demo" /></a>&nbsp;&nbsp;<a href="https://github.com/ar-khabiri/my-chat"><img src="https://img.shields.io/badge/Source_Code-1E293B?style=flat-square&logo=github&logoColor=white" alt="Najwa Repo" /></a>
+<a href="https://chat.abdelrhman.online/"><img src="https://img.shields.io/badge/Live_Demo-3A3F6B?style=flat-square&logo=vercel&logoColor=FBBF77" alt="Najwa Live Demo" /></a>&nbsp;&nbsp;<a href="https://github.com/ar-khabiri/my-chat"><img src="https://img.shields.io/badge/Source_Code-17234A?style=flat-square&logo=github&logoColor=8EA2E8" alt="Najwa Repo" /></a>
 
 <br />
 
@@ -39,49 +38,49 @@
 
 `Next.js` `TypeScript` `Supabase` `Zod` `shadcn/ui` `Tailwind`
 
-<a href="https://ztec.abdelrhman.online/"><img src="https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Ztec Live Demo" /></a>&nbsp;&nbsp;<a href="https://github.com/ar-khabiri/Ztec"><img src="https://img.shields.io/badge/Source_Code-1E293B?style=flat-square&logo=github&logoColor=white" alt="Ztec Repo" /></a>
+<a href="https://ztec.abdelrhman.online/"><img src="https://img.shields.io/badge/Live_Demo-3A3F6B?style=flat-square&logo=vercel&logoColor=FBBF77" alt="Ztec Live Demo" /></a>&nbsp;&nbsp;<a href="https://github.com/ar-khabiri/Ztec"><img src="https://img.shields.io/badge/Source_Code-17234A?style=flat-square&logo=github&logoColor=8EA2E8" alt="Ztec Repo" /></a>
 
 ---
 
 ## Tech Stack
 
 **Frontend**  
-![TypeScript](https://img.shields.io/badge/TypeScript-1E293B?style=flat-square&logo=typescript&logoColor=3178C6)
-![React](https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-1E293B?style=flat-square&logo=nextdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-1E293B?style=flat-square&logo=vite&logoColor=646CFF)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1E293B?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-1E293B?style=flat-square&logo=shadcnui&logoColor=white)
-![TanStack Query](https://img.shields.io/badge/TanStack_Query-1E293B?style=flat-square&logo=reactquery&logoColor=FF4154)
-![Zustand](https://img.shields.io/badge/Zustand-1E293B?style=flat-square)
-![React Hook Form](https://img.shields.io/badge/React_Hook_Form-1E293B?style=flat-square&logo=reacthookform&logoColor=EC5990)
-![Zod](https://img.shields.io/badge/Zod-1E293B?style=flat-square&logo=zod&logoColor=3E67B1)
+![TypeScript](https://img.shields.io/badge/TypeScript-17234A?style=flat-square&logo=typescript&logoColor=3178C6)
+![React](https://img.shields.io/badge/React-17234A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-17234A?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-17234A?style=flat-square&logo=vite&logoColor=646CFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-17234A?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-17234A?style=flat-square&logo=shadcnui&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-17234A?style=flat-square&logo=reactquery&logoColor=FF4154)
+![Zustand](https://img.shields.io/badge/Zustand-17234A?style=flat-square)
+![React Hook Form](https://img.shields.io/badge/React_Hook_Form-17234A?style=flat-square&logo=reacthookform&logoColor=EC5990)
+![Zod](https://img.shields.io/badge/Zod-17234A?style=flat-square&logo=zod&logoColor=3E67B1)
 
 **Backend**  
-![Node.js](https://img.shields.io/badge/Node.js-1E293B?style=flat-square&logo=nodedotjs&logoColor=339933)
-![Express](https://img.shields.io/badge/Express-1E293B?style=flat-square&logo=express&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-1E293B?style=flat-square&logo=socketdotio&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-1E293B?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-17234A?style=flat-square&logo=nodedotjs&logoColor=339933)
+![Express](https://img.shields.io/badge/Express-17234A?style=flat-square&logo=express&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-17234A?style=flat-square&logo=socketdotio&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-17234A?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
 **Database & BaaS**  
-![MongoDB](https://img.shields.io/badge/MongoDB-1E293B?style=flat-square&logo=mongodb&logoColor=47A248)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E293B?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Supabase](https://img.shields.io/badge/Supabase-1E293B?style=flat-square&logo=supabase&logoColor=3ECF8E)
+![MongoDB](https://img.shields.io/badge/MongoDB-17234A?style=flat-square&logo=mongodb&logoColor=47A248)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17234A?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Supabase](https://img.shields.io/badge/Supabase-17234A?style=flat-square&logo=supabase&logoColor=3ECF8E)
 
 **Testing & Infra**  
-![Vitest](https://img.shields.io/badge/Vitest-1E293B?style=flat-square&logo=vitest&logoColor=FCC72B)
-![Playwright](https://img.shields.io/badge/Playwright-1E293B?style=flat-square&logo=playwright&logoColor=2EAD33)
-![Git](https://img.shields.io/badge/Git-1E293B?style=flat-square&logo=git&logoColor=F05032)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-1E293B?style=flat-square&logo=cloudflare&logoColor=F38020)
-![Vercel](https://img.shields.io/badge/Vercel-1E293B?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-1E293B?style=flat-square&logo=render&logoColor=46E3B7)
+![Vitest](https://img.shields.io/badge/Vitest-17234A?style=flat-square&logo=vitest&logoColor=FCC72B)
+![Playwright](https://img.shields.io/badge/Playwright-17234A?style=flat-square&logo=playwright&logoColor=2EAD33)
+![Git](https://img.shields.io/badge/Git-17234A?style=flat-square&logo=git&logoColor=F05032)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-17234A?style=flat-square&logo=cloudflare&logoColor=F38020)
+![Vercel](https://img.shields.io/badge/Vercel-17234A?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-17234A?style=flat-square&logo=render&logoColor=46E3B7)
 
 ---
 
 ## GitHub Streak
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=ar-khabiri&theme=transparent&hide_border=true&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6&currStreakNum=3B82F6&sideNums=64748B&sideLabels=64748B&dates=64748B&stroke=334155" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=ar-khabiri&theme=transparent&hide_border=true&ring=8EA2E8&fire=FBBF77&currStreakLabel=7B8CDE&currStreakNum=7B8CDE&sideNums=7B8CDE&sideLabels=64748B&dates=64748B&stroke=3A3F6B" alt="GitHub Streak" />
 </div>
 
 ---
