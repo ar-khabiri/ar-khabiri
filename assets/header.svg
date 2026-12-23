@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" role="img" aria-label="Abdelrahman Mohamed - Full-Stack Developer">
+  <defs>
+    <radialGradient id="skyGlow" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#28313e" />
+      <stop offset="48%" stop-color="#131820" />
+      <stop offset="100%" stop-color="#06080c" />
+    </radialGradient>
+
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0" stop-opacity="0.16" />
+      <stop offset="65%" stop-color="#cbd5e1" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="fogGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#cbd5e1" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+
+    <filter id="textGlow" x="-15%" y="-30%" width="130%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect width="900" height="220" rx="12" />
+    </clipPath>
+
+    <clipPath id="typeLine1">
+      <rect x="190" y="62" width="0" height="54">
+        <animate attributeName="width" from="0" to="520" dur="1.7s" begin="0.2s" fill="freeze" />
+      </rect>
+    </clipPath>
+
+    <clipPath id="typeLine2">
+      <rect x="210" y="116" width="0" height="36">
+        <animate attributeName="width" from="0" to="480" dur="1.4s" begin="1.7s" fill="freeze" />
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 30px;
+      font-weight: 700;
+      fill: #f8fafc;
+      letter-spacing: 0.5px;
+    }
+    .subtitle {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 16px;
+      font-weight: 500;
+      fill: #94a3b8;
+      letter-spacing: 0.4px;
+    }
+    .cursor {
+      fill: #3b82f6;
+      animation: blink 1s steps(2, start) infinite;
+    }
+    .beam-1 {
+      animation: beamPulse 7s ease-in-out infinite;
+    }
+    .beam-2 {
+      animation: beamPulse 9s ease-in-out infinite 2.5s;
+    }
+    .fog-1 {
+      animation: fogDrift 20s ease-in-out infinite alternate;
+    }
+    .fog-2 {
+      animation: fogDriftReverse 26s ease-in-out infinite alternate;
+    }
+    .tree-left {
+      transform-origin: 70px 220px;
+      animation: swaySlow 8s ease-in-out infinite;
+    }
+    .tree-right {
+      transform-origin: 830px 220px;
+      animation: swaySlow 9.5s ease-in-out infinite 1.2s;
+    }
+    .branch-top {
+      transform-origin: 0px 20px;
+      animation: swayBranch 6.5s ease-in-out infinite;
+    }
+    .grass-1 {
+      transform-origin: 180px 220px;
+      animation: swayGrass 4.5s ease-in-out infinite;
+    }
+    .grass-2 {
+      transform-origin: 710px 220px;
+      animation: swayGrass 5.2s ease-in-out infinite 0.8s;
+    }
+    .mote-1 { animation: floatMote 11s ease-in-out infinite; }
+    .mote-2 { animation: floatMote 14s ease-in-out infinite 3s; }
+    .mote-3 { animation: floatMote 9.5s ease-in-out infinite 1.5s; }
+    .mote-4 { animation: floatMote 12.5s ease-in-out infinite 4.5s; }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes beamPulse {
+      0%, 100% { opacity: 0.45; transform: translateX(0px); }
+      50% { opacity: 0.9; transform: translateX(14px); }
+    }
+    @keyframes fogDrift {
+      0% { transform: translateX(-45px); }
+      100% { transform: translateX(55px); }
+    }
+    @keyframes fogDriftReverse {
+      0% { transform: translateX(45px); }
+      100% { transform: translateX(-50px); }
+    }
+    @keyframes swaySlow {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(1.6deg); }
+    }
+    @keyframes swayBranch {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(2.4deg); }
+    }
+    @keyframes swayGrass {
+      0%, 100% { transform: skewX(0deg); }
+      50% { transform: skewX(7deg); }
+    }
+    @keyframes floatMote {
+      0% { transform: translate(0px, 16px); opacity: 0; }
+      25% { opacity: 0.55; }
+      75% { opacity: 0.35; }
+      100% { transform: translate(18px, -45px); opacity: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="900" height="220" fill="url(#skyGlow)" />
+
+    <polygon class="beam-1" points="260,0 385,0 470,220 295,220" fill="url(#beamGrad)" />
+    <polygon class="beam-2" points="510,0 620,0 710,220 555,220" fill="url(#beamGrad)" />
+
+    <g fill="#0b0e14" opacity="0.72">
+      <path d="M135,220 L142,40 L149,220 Z" />
+      <path d="M210,220 L215,75 L220,220 Z" />
+      <path d="M685,220 L691,55 L697,220 Z" />
+      <path d="M760,220 L765,85 L771,220 Z" />
+    </g>
+
+    <ellipse class="fog-1" cx="380" cy="175" rx="340" ry="42" fill="url(#fogGrad)" filter="url(#softBlur)" />
+    <ellipse class="fog-2" cx="560" cy="195" rx="380" ry="38" fill="url(#fogGrad)" filter="url(#softBlur)" />
+
+    <g fill="#e2e8f0">
+      <circle class="mote-1" cx="240" cy="150" r="1.4" />
+      <circle class="mote-2" cx="410" cy="175" r="1.8" />
+      <circle class="mote-3" cx="595" cy="145" r="1.3" />
+      <circle class="mote-4" cx="730" cy="168" r="1.6" />
+    </g>
+
+    <g class="tree-left" fill="#05070a">
+      <path d="M42,220 C52,155 56,80 50,0 L76,0 C74,75 82,150 96,220 Z" />
+      <path d="M68,92 C98,84 128,74 152,58 C124,80 96,94 68,105 Z" />
+      <path d="M56,128 C34,116 14,108 0,104 L0,115 C18,120 38,128 58,140 Z" />
+    </g>
+
+    <g class="branch-top" fill="#05070a">
+      <path d="M0,14 C55,22 108,34 158,18 C110,42 58,34 0,28 Z" />
+      <path d="M88,28 C108,42 124,52 142,56 C120,56 102,46 80,32 Z" />
+    </g>
+
+    <g class="tree-right" fill="#05070a">
+      <path d="M806,220 C820,145 826,75 824,0 L852,0 C848,80 854,155 864,220 Z" />
+      <path d="M824,84 C790,74 762,62 736,44 C766,68 794,84 824,96 Z" />
+      <path d="M830,136 C806,130 786,124 768,116 C788,130 808,138 830,148 Z" />
+    </g>
+
+    <g class="grass-1" fill="#05070a">
+      <path d="M150,220 Q154,196 146,184 Q159,198 160,220 Z" />
+      <path d="M168,220 Q176,192 184,180 Q180,198 178,220 Z" />
+      <path d="M190,220 Q198,200 208,192 Q200,206 198,220 Z" />
+    </g>
+
+    <g class="grass-2" fill="#05070a">
+      <path d="M692,220 Q686,198 678,188 Q694,200 700,220 Z" />
+      <path d="M712,220 Q720,194 728,184 Q722,202 722,220 Z" />
+      <path d="M734,220 Q742,202 752,195 Q744,208 742,220 Z" />
+    </g>
+
+    <path d="M0,206 Q160,194 340,205 T700,202 T900,208 L900,220 L0,220 Z" fill="#040508" />
+
+    <g clip-path="url(#typeLine1)" filter="url(#textGlow)">
+      <text x="450" y="102" text-anchor="middle" class="title">&gt; Abdelrahman Mohamed<tspan class="cursor">_</tspan></text>
+    </g>
+
+    <g clip-path="url(#typeLine2)">
+      <text x="450" y="138" text-anchor="middle" class="subtitle">Full-Stack Developer · React · Node.js</text>
+    </g>
+  </g>
+</svg>
